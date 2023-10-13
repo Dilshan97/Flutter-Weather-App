@@ -13,12 +13,8 @@ class Home extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.black,
       extendBodyBehindAppBar: true,
-      appBar: AppBar(
-        elevation: 0,
-        backgroundColor: Colors.transparent,
-      ),
       body: Padding(
-        padding:  EdgeInsets.fromLTRB(
+        padding: EdgeInsets.fromLTRB(
           size.width * 0.07,
           1.2 * kToolbarHeight,
           size.width * 0.08,
@@ -62,9 +58,14 @@ class Home extends StatelessWidget {
                 ),
               ),
               BackdropFilter(
-                filter: ImageFilter.blur(sigmaX: 100.0, sigmaY: 100.0),
+                filter: ImageFilter.blur(
+                  sigmaX: 100.0,
+                  sigmaY: 100.0,
+                ),
                 child: Container(
-                  decoration: const BoxDecoration(color: Colors.transparent),
+                  decoration: const BoxDecoration(
+                    color: Colors.transparent,
+                  ),
                 ),
               ),
               SizedBox(
@@ -78,10 +79,11 @@ class Home extends StatelessWidget {
                       style: GoogleFonts.poppins(
                         color: Colors.white,
                         fontWeight: FontWeight.w300,
+                        fontSize: size.width * 0.035,
                       ),
                     ),
                     SizedBox(
-                      height: size.height * 0.010,
+                      height: size.height * 0.006,
                     ),
                     Text(
                       "Good Morning",
@@ -117,7 +119,7 @@ class Home extends StatelessWidget {
                     ),
                     Center(
                       child: Text(
-                        "Friday 18 - 09.45pm",
+                        "Friday 18 - 09.45 pm",
                         style: GoogleFonts.poppins(
                           color: Colors.white,
                         ),
@@ -146,7 +148,7 @@ class Home extends StatelessWidget {
                         vertical: size.height * 0.007,
                       ),
                       child: Divider(
-                        color: Colors.grey[400],
+                        color: Colors.grey[700],
                       ),
                     ),
                     const Row(

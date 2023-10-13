@@ -23,7 +23,7 @@ class ShortInfo extends StatelessWidget {
           scale: 8,
         ),
         SizedBox(
-          width: size.width * 0.010,
+          width: size.width * 0.012,
         ),
         Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -34,6 +34,9 @@ class ShortInfo extends StatelessWidget {
                 color: Colors.white,
                 fontWeight: FontWeight.w300,
               ),
+            ),
+            SizedBox(
+              height: size.height * 0.008,
             ),
             Text(
               data,
