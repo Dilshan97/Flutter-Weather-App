@@ -27,6 +27,10 @@ class Home extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.black,
       extendBodyBehindAppBar: true,
+      appBar: AppBar(
+        elevation: 0,
+        backgroundColor: Colors.transparent,
+      ),
       body: Padding(
         padding: EdgeInsets.fromLTRB(
           size.width * 0.07,
@@ -85,7 +89,6 @@ class Home extends StatelessWidget {
               BlocBuilder<WeatherBlocBloc, WeatherBlocState>(
                 builder: (context, state) {
                   if (state is WeatherBlocSuccess) {
-                    print(state);
                     return SizedBox(
                       width: size.width,
                       height: size.height,
@@ -112,7 +115,9 @@ class Home extends StatelessWidget {
                               letterSpacing: 1,
                             ),
                           ),
-                          Image.asset('assets/images/1.png'),
+                          WeatherIcon(
+                            code: state.weather.weatherConditionCode!,
+                          ),
                           Center(
                             child: Text(
                               '${state.weather.temperature!.celsius!.round()}°C',
