@@ -33,6 +33,7 @@ class ShortInfo extends StatelessWidget {
               style: GoogleFonts.poppins(
                 color: Colors.white,
                 fontWeight: FontWeight.w300,
+                fontSize: size.width * 0.036,
               ),
             ),
             SizedBox(
@@ -43,6 +44,7 @@ class ShortInfo extends StatelessWidget {
               style: GoogleFonts.poppins(
                 color: Colors.white,
                 fontWeight: FontWeight.w700,
+                fontSize: size.width * 0.034,
               ),
             ),
           ],
