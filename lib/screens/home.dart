@@ -71,7 +71,7 @@ class Home extends StatelessWidget {
                   width: size.width,
                   height: size.height * 0.30,
                   decoration: const BoxDecoration(
-                    color: Color(0xffffAB40),
+                    color: Colors.redAccent,
                   ),
                 ),
               ),
@@ -100,7 +100,7 @@ class Home extends StatelessWidget {
                             style: GoogleFonts.poppins(
                               color: Colors.white,
                               fontWeight: FontWeight.w300,
-                              fontSize: size.width * 0.035,
+                              fontSize: size.width * 0.040,
                             ),
                           ),
                           SizedBox(
