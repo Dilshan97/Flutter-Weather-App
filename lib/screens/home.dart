@@ -129,7 +129,7 @@ class Home extends StatelessWidget {
                       height: size.height * 0.030,
                     ),
                     const Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                       children: [
                         ShortInfo(
                           label: 'Sunrise',
@@ -152,7 +152,7 @@ class Home extends StatelessWidget {
                       ),
                     ),
                     const Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                       children: [
                         ShortInfo(
                           label: 'Temp Max',
