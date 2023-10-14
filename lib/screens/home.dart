@@ -1,8 +1,8 @@
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_weather_app/screens/widgets/short_info.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'widgets/_widgets.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});
